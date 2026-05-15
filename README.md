@@ -88,6 +88,8 @@ go build -o harnessless-client ./cmd/client
 ./harnessless-client shutdown
 ```
 
+For a ready always-on Browser Use Cloud browser controlled from Telegram on your own VPS, see [Browser Use Box](https://browser-use.com/bux) and the [15-second demo](https://www.tiktok.com/@browser_use/video/7639824093721758989).
+
 ---
 
 ## Client commands
